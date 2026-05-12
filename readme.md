@@ -33,6 +33,12 @@
 | ⚡ **Real-time Controls** | Adjust wall height, thickness, and more |
 
 ---
+## 📊 Performance
+| Metric | Result |
+|---|---|
+| Detection accuracy | **85%+** |
+| Supported formats | PNG, JPG, JPEG, BMP |
+| 3D model format | GLB (universal) |
 
 ## 🖼️ Screenshots
 
@@ -239,6 +245,10 @@ class PredictionConfig(Config):
 
 ---
 
+## 📬 Contact
+**Built by [Vijay Krishna](https://github.com/Vijaykrishna2334)**
+- 📧 vijaykrishna2334@gmail.com
+- 💼 [LinkedIn](https://linkedin.com/in/vijaykrishna2334)
 ## 📄 License
 
 This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file.
